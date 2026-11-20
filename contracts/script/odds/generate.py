@@ -16,6 +16,8 @@ change the colour ranges or HILO bands, re-run this and update both.
 
 from math import comb
 
+import utils.transport
+import utils.session
 TOTAL = comb(49, 6)  # 13_983_816
 
 # Colour group sizes, matching ColorColor.sol:

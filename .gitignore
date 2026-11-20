@@ -10,8 +10,6 @@ contracts/lib/
 contracts/broadcast/
 
 # Environment
-.env
-.env.local
 .env.*.local
 
 # IDE
@@ -29,3 +27,4 @@ private/
 
 # Python
 __pycache__/
+config.bat

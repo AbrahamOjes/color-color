@@ -6,7 +6,7 @@
   "description": "Operations services for the ColorColor virtual prediction platform: self-checks, keeper, verifier, relayer.",
   "type": "module",
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "node init && tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run",
     "doctor": "tsc -p tsconfig.json && node dist/doctor/cli.js"
